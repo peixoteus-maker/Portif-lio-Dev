@@ -1,0 +1,25 @@
+.container {
+    width: 1040px;
+    display: flex;
+    border: 2px solid green;
+    
+}
+
+header {
+    align-content: center;
+
+
+
+    img {
+        display: inline-block;
+        position: absolute;
+        img {
+            position: relative;
+            align-content: end;
+            justify-content: end;
+            width: 32px;
+            height: 32px;
+
+        }
+    }
+}
