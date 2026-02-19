@@ -1,25 +1,24 @@
-.container {
-    width: 1040px;
-    display: flex;
-    border: 2px solid green;
+
+
+h1 {
+    font: var(--h1);
+    font-weight: bold;
+
     
+
 }
+h2 {
+    font: var(--text-subtitle);
+    color: var(--color-base-gray200);
 
-header {
-    align-content: center;
+}
+strong {
+  color: var(--color-primory-red);
+  font: var(--font-inc-family);
 
+}
+p {
+  font: var(--text-sm);
+  color: var(--color-base-gray300);
 
-
-    img {
-        display: inline-block;
-        position: absolute;
-        img {
-            position: relative;
-            align-content: end;
-            justify-content: end;
-            width: 32px;
-            height: 32px;
-
-        }
-    }
 }

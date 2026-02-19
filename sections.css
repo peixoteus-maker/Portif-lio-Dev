@@ -1,6 +1,44 @@
-.intro {
-    grid-template-rows: (4);
+
+img {
+    height: 112px;
+    width: 112px;
+    object-fit: contain;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: 50px;
+    padding: 5px;
+    border: solid 2px var(--color-primory-red);
     
+ 
+}
+.iconcode {
+    position: relative;
+    display: inline-flex;
+    height: 32px;
+    width: 32px;
+    border-radius: 0;
+    left: 80px;
+    top: 80px;
+    border: none;
+    object-fit: contain;
+
+}
+
+#projects {
+  background-color: var(--color-base-gray400);
+  height: 917px;
+  width: 1366px;
+
+
+}
+
+#services {
+  background-color: var(--color-base-gray600);
+  height: 480px;
+  width: 1366px;
+  background-position: center;
+  aspect-ratio: 1/1;
+
 
 
 }

@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  
 }
 
 :root {
@@ -28,4 +29,68 @@
   --text-subtitle: 20px/120% var(--font-inc-family);
   --text-md: 16px/140% var(--font-maven-family);
   --text-sm: 14px/140% var(--font-maven-family);
+}
+body {
+  width: 1366px;
+  display: block;
+  align-content: center;
+  justify-content: center;
+}
+header {
+  max-width: 1040px;
+  height: 447px;
+  display: block;
+  flex-direction: column;
+  justify-content: center;
+  background: url(assets/BG/Background_Intro.png);
+  background-position: center;
+  background-size: contain;
+
+}
+h1 {
+  font: var(--font-asap-family);
+  color: var(--color-base-gray100);
+}
+h2 {
+  font: var(--font-inc-family);
+  color: var(--color-base-gray200);
+
+}
+
+#intro {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+#pic-profile {
+  margin: 120px auto;
+  position: absolute;
+   
+  .iconcode {
+    position: relative;
+    left: 20px;
+
+  }
+}
+
+.container {
+  display: block;
+  width: 1040px;
+  height: 447px;
+  text-align: center;
+  justify-content: center;
+  margin-top: 56px;
+  align-self: center;
+}
+#contact {
+  background: url(assets/BG/Background_Intro.png);
+  background-size: contain;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 128px 120px 200px;
+  gap: 48px;
+  width: 1366px;
+  height: 787px;
 }
