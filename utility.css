@@ -1,6 +1,32 @@
-.style {
-  z-index: -1;
+.grid {
+  display: grid;
 }
 
+.grid-flow-col {
+  grid-auto-flow: column;
+}
 
+.gap-16 {
+  gap: 16px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+
+  background-color: var(--color-base-gray400);
+  background-position: center;
+  justify-content: center;
+
+  border-radius: 999px;
+  padding: 8px 16px;
+
+}
+.setabaixo {
+  
+  flex-direction: center;
+  height: 32px;
+  width: 32px;
+
+}
 

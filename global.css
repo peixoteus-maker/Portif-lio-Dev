@@ -14,7 +14,7 @@
   --color-base-gray100: #e2e4e9;
   --color-base-gray200: #c0c4ce;
   --color-base-gray300: #878ea1;
-  --color-base-gray400: #292c34;
+  --color-base-gray400: #292c34; 
   --color-base-gray500: #16181d;
   --color-base-gray600: #0d0e11;
 
@@ -32,20 +32,23 @@
 }
 body {
   width: 1366px;
-  display: block;
-  align-content: center;
-  justify-content: center;
+  margin: auto;
 }
 header {
-  max-width: 1040px;
-  height: 447px;
-  display: block;
+  max-width: 1366px;
+  height: 750px;
+  display: flex;
   flex-direction: column;
   justify-content: center;
   background: url(assets/BG/Background_Intro.png);
   background-position: center;
   background-size: contain;
-
+}
+a {
+  text-decoration: none;
+  color: var(--color-base-gray200);
+  justify-content: center;
+  display: flex;
 }
 h1 {
   font: var(--font-asap-family);
@@ -56,32 +59,46 @@ h2 {
   color: var(--color-base-gray200);
 
 }
-
+header > div {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  margin-top: 120px;
+  height: 112px;
+  
+}
 #intro {
   display: flex;
   justify-content: center;
   align-content: center;
+  width: 680px;
 }
 #pic-profile {
-  margin: 120px auto;
-  position: absolute;
-   
-  .iconcode {
-    position: relative;
-    left: 20px;
-
-  }
+  /* margin: 120px auto; */
+}
+div >.iconcode {
+  position: relative;
+  left: 35px;
+  top: 35px;
 }
 
 .container {
   display: block;
-  width: 1040px;
+  margin-top: 56px;
+  width: 680px;
   height: 447px;
   text-align: center;
   justify-content: center;
-  margin-top: 56px;
   align-self: center;
 }
+#iconstag {
+  flex-direction: row;
+  display: inline-flex;
+  justify-content: center;
+  
+}
+
 #contact {
   background: url(assets/BG/Background_Intro.png);
   background-size: contain;

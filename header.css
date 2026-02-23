@@ -1,24 +1,42 @@
-
-
-h1 {
+header {
+  h1 {
     font: var(--h1);
     font-weight: bold;
-
+    margin-top: 5px;
     
+  }
 
-}
 h2 {
-    font: var(--text-subtitle);
-    color: var(--color-base-gray200);
-
+  font: var(--text-subtitle);
+  color: var(--color-base-gray200);
 }
 strong {
   color: var(--color-primory-red);
   font: var(--font-inc-family);
-
 }
 p {
   font: var(--text-sm);
   color: var(--color-base-gray300);
+  margin-top: 20px;
+}
+
+span {
+  
+  justify-items: center;
+  gap: 8px;
 
 }
+span > a{
+  
+  align-items: center;
+  display: inline-flex;
+  font: var(--text-md);
+}
+figure {
+  display: flex;
+  justify-content: center;
+  border: solid green 1px;
+  margin: 94px auto 57px;
+}
+}
+

@@ -1,35 +1,28 @@
-
-img {
-    height: 112px;
-    width: 112px;
-    object-fit: contain;
-    border-radius: 50%;
-    position: absolute;
-    margin-top: 50px;
-    padding: 5px;
-    border: solid 2px var(--color-primory-red);
-    
- 
+div > img {
+  height: 96px;
+  width: 96px;
+  object-fit: contain;
+  border-radius: 50%;
+  position: absolute;
+  padding: 5px;
+  border: solid 2px var(--color-primory-red);
 }
 .iconcode {
-    position: relative;
-    display: inline-flex;
-    height: 32px;
-    width: 32px;
-    border-radius: 0;
-    left: 80px;
-    top: 80px;
-    border: none;
-    object-fit: contain;
-
+  position: relative;
+  display: inline-flex;
+  height: 32px;
+  width: 32px;
+  border: none;
+  object-fit: contain;
+  padding: 0;
 }
 
+  
+
 #projects {
-  background-color: var(--color-base-gray400);
+  background-color: var(--color-base-gray500);
   height: 917px;
   width: 1366px;
-
-
 }
 
 #services {
@@ -38,7 +31,4 @@ img {
   width: 1366px;
   background-position: center;
   aspect-ratio: 1/1;
-
-
-
 }
