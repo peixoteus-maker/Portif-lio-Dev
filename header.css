@@ -24,6 +24,12 @@ span {
   
   justify-items: center;
   gap: 8px;
+  
+
+}
+span > img {
+  fill: currentColor;
+  filter: hue-rotate(--color-primary-blue);
 
 }
 span > a{
@@ -31,12 +37,11 @@ span > a{
   align-items: center;
   display: inline-flex;
   font: var(--text-md);
+  
 }
 figure {
   display: flex;
   justify-content: center;
-  border: solid green 1px;
   margin: 94px auto 57px;
 }
 }
-
