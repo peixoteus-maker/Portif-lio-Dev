@@ -6,7 +6,7 @@ header {
     
   }
 
-h2 {
+h3 {
   font: var(--text-subtitle);
   color: var(--color-base-gray200);
 }
@@ -25,13 +25,8 @@ span {
   justify-items: center;
   gap: 8px;
   
-
 }
-span > img {
-  fill: currentColor;
-  filter: hue-rotate(--color-primary-blue);
 
-}
 span > a{
   
   align-items: center;

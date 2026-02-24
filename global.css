@@ -74,9 +74,7 @@ header > div {
   align-content: center;
   width: 680px;
 }
-#pic-profile {
-  /* margin: 120px auto; */
-}
+
 div >.iconcode {
   position: relative;
   left: 35px;
