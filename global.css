@@ -2,7 +2,6 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  
 }
 
 :root {
@@ -14,7 +13,7 @@
   --color-base-gray100: #e2e4e9;
   --color-base-gray200: #c0c4ce;
   --color-base-gray300: #878ea1;
-  --color-base-gray400: #292c34; 
+  --color-base-gray400: #292c34;
   --color-base-gray500: #16181d;
   --color-base-gray600: #0d0e11;
 
@@ -57,7 +56,6 @@ h1 {
 h2 {
   font: var(--font-inc-family);
   color: var(--color-base-gray200);
-
 }
 header > div {
   justify-content: center;
@@ -66,7 +64,6 @@ header > div {
   box-sizing: border-box;
   margin-top: 120px;
   height: 112px;
-  
 }
 #intro {
   display: flex;
@@ -75,7 +72,7 @@ header > div {
   width: 680px;
 }
 
-div >.iconcode {
+div > .iconcode {
   position: relative;
   left: 35px;
   top: 35px;
@@ -94,7 +91,20 @@ div >.iconcode {
   flex-direction: row;
   display: inline-flex;
   justify-content: center;
-  
+}
+#projects {
+  background-color: var(--color-base-gray500);
+  height: 917px;
+  width: 1366px;
+}
+
+#services {
+  background-color: var(--color-base-gray600);
+  height: 480px;
+  width: 1366px;
+  background-position: center;
+  aspect-ratio: 1/1;
+ 
 }
 
 #contact {

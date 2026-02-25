@@ -17,16 +17,4 @@ div > img {
   padding: 0;
 }
 
-#projects {
-  background-color: var(--color-base-gray500);
-  height: 917px;
-  width: 1366px;
-}
 
-#services {
-  background-color: var(--color-base-gray600);
-  height: 480px;
-  width: 1366px;
-  background-position: center;
-  aspect-ratio: 1/1;
-}
