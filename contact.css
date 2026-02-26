@@ -1,13 +1,13 @@
 #contact {
-  /* margin: auto; */
+  margin: inline;
   text-align: center;
   flex-direction: column;
   align-items: center;
-  display: inline-flex;
-  box-sizing: border-box;
+  
 }
 
 #contact > div {
+  justify-content: flex-start;
   width: 420px;
   height: 91px;
   font: var(--text-md);
@@ -23,64 +23,56 @@
     margin: 8px 0 8px;
   }
 }
-#contact div >a {
-    display: grid;
-    grid-auto-flow: column;
-    
-    /* width: 400px; */
-    
-
+#contactbadjes {
+  display: flex;
+  
 }
+
 #contactbadjes div {
-    display: grid;
-    grid-auto-flow: column;
-    grid-template-rows: 1fr;
+    display: flex;
+    justify-content: center;
     align-items: center;
 
-    width: 400px;
+    max-width: 400px;
     height: 68px;
 
     background-color: var(--color-base-gray400);
     background-position: center;
     border-radius: 8px;
-
-
-
 }
 
-#contactbadjes a {   
-    height: 22px;
-    color: var(--color-base-gray200);
-    font: var(--text-md);
-    text-align: center;
-    justify-content: end;
-}
-#contactbadjes span {
-    /* display: flex; */
-    
-    
-    
-    
-}
-
-.logosctt {
-    align-items: center;
-    justify-content: start;
-    width: 32px;
-    height: 32px;
-    
-    img {
-        /* margin: 20px; */
-        
-        
-        
-    }
-}
-.setadiagonal {
-  /* margin: auto 20px; */
-  /* justify-content: right; */
-  width: 32px;
-  height: 32px;
-  /* align-items: center; */
+#contactbadjes a {
   
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 20px;
+  margin-right: 20px;
+
+  height: 22px;
+  color: var(--color-base-gray200);
+  font: var(--text-md);
+
+  }
+.textbadjes {
+  margin-left: 12px;
+  margin-right: 12px;
+  text-align: left;
+  width: 348px;
 }
+
+.logosctt img {
+    align-items: center;
+    height: 28px;
+    object-fit: contain;
+    
+    justify-content: flex-start;    
+}
+.setadiagonal img {
+  height: 20px;
+  align-items: center;
+  object-fit: contain;
+    
+}
+
+
