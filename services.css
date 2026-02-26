@@ -1,17 +1,19 @@
 #services {
-    margin: auto;
-    text-align: center;
-    flex-direction: column;
-    align-items: center;
-    display: flex;
-
+  margin: auto;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  display: flex;
 }
 #services figure {
-    margin-top: 56px;
-    gap: 24px;
+  margin-top: 56px;
+  gap: 24px;
+  display: inline-flex;
+  text-align: left;
+  margin-bottom: 120px;
 }
 
-#services >h3 {
+#services > h3 {
   font: var(--text-subtitle);
   color: var(--color-primory-red);
   font-size: 20px;
@@ -33,20 +35,12 @@
   width: 355px;
   height: 29px;
 }
-figure >span {
-    width: 280px;
-    height: 155px;
-    border: solid var(--color-base-gray500) 2px;
-    border-radius: 20px;
-    color: var(--color-base-gray200);
-    font: var(--text-sm);
-    
-    
+figure > span {
+  width: 280px;
+  height: 155px;
+  border: solid var(--color-base-gray500) 2px;
+  border-radius: 20px;
+  color: var(--color-base-gray200);
+  font: var(--text-sm);
+  align-items: center;
 }
-.card {
-    justify-content: center;
-    grid-template-columns: 3fr;
-
-}
-
-
