@@ -38,5 +38,15 @@ figure {
   display: flex;
   justify-content: center;
   margin: 94px auto 57px;
+
+img {
+  width: 32px;
+  height: 32px;
 }
+}
+}
+.setabaixo {
+  &:hover a{
+    scroll-behavior: smooth;
+  }
 }

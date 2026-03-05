@@ -27,12 +27,16 @@
   display: flex;
   flex-direction: column;
 
-
-  
 }
 
 Figure >div {
   display: block;
+
+  &:hover {
+  border: solid 1.5px var(--color-primory-blue);
+  color: var(--color-primory-blue);
+  height: 68px;
+  }
 }
 
 
@@ -47,13 +51,6 @@ Figure >div {
     background-color: var(--color-base-gray400);
     background-position: center;
     border-radius: 8px;
-
-&:hover a {
-  /* border: outset 1.5px var(--color-primory-blue);
-  color: var(--color-primory-blue);
-  height: 68px; */
-}
-
     
 }
 
@@ -65,15 +62,19 @@ Figure >div {
   margin-left: 20px;
   margin-right: 20px;
   max-width: 400px;
+  text-decoration: none;
 
   height: 22px;
   color: var(--color-base-gray200);
   font: var(--text-md);
 &:hover {
-  color: yellow;
-  border: 3px solid blue;
+  height: 60px;
+  
 }
-  }
+}
+#contactbadjes a:hover img {
+  filter:drop-shadow(0 0 10px var(--color-primory-blue));
+}
 
 .textbadjes {
   margin-left: 12px;
@@ -85,10 +86,18 @@ Figure >div {
 .logosctt img {
     align-items: center;
     height: 28px;
-    object-fit: contain;
-    fill: currentColor;
-    
-    justify-content: flex-start;
+    object-fit: contain;   
+    justify-content: center;
+    color: inherit;
+    &:hover {
+      color: var(--color-primory-blue);
+    }
+  }
+.logosctt {
+    /* &:hover {
+      stroke: yellow; */
+      
+}
 }
 .setadiagonal img {
   height: 20px;
@@ -97,5 +106,3 @@ Figure >div {
   fill: currentColor;
     
 }
-
-
